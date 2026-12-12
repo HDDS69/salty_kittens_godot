@@ -363,7 +363,7 @@ autoplay = "hidel"
 
 [node name="Camera2D" type="Camera2D" parent="CollisionShape2D"]
 position = Vector2(1.25, -20.25)
-zoom = Vector2(6, 6)
+zoom = Vector2(4.5, 4.5)
 limit_enabled = false
 position_smoothing_enabled = true
 position_smoothing_speed = 4.0

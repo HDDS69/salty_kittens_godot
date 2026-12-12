@@ -43,6 +43,10 @@ mouse_cursor/custom_image="uid://c84o5lhfnvnbk"
 
 movie_writer/disable_vsync=true
 
+[editor_plugins]
+
+enabled=PackedStringArray()
+
 [input]
 
 ui_accept={

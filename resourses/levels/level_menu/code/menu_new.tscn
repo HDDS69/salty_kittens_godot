@@ -347,9 +347,9 @@ text = "выход"
 
 [node name="test" type="Button" parent="buttons_group"]
 layout_mode = 0
-offset_left = 1102.857
+offset_left = 642.85693
 offset_top = 310.0
-offset_right = 1165.5331
+offset_right = 705.53296
 offset_bottom = 330.892
 scale = Vector2(0.82054657, 0.82054657)
 theme_override_fonts/font = ExtResource("2_1i4p3")
